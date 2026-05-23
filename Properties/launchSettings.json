@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "FacebookPageAPI": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:63685;http://localhost:63686"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+.vs/
+bin/
+obj/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+*.nupkg
+*.snupkg
+
+appsettings.Development.json
+*.log
